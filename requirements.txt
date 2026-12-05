@@ -1,0 +1,5 @@
+torch>=2.6
+matplotlib
+pandas
+transformers>=4.48,<5
+notebook
